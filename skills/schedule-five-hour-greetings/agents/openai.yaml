@@ -1,0 +1,6 @@
+interface:
+  display_name: "五小时开工问候 · EarlyBird"
+  short_description: "自己选每天几点开始，自动排出后续五小时问候，夜间静默，随时可改"
+  default_prompt: "用 $schedule-five-hour-greetings 设置每天的开工问候。如果我没指定起点，先问我每天几点开始，再按当地时间每隔五小时安排一次，夜间静默。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
